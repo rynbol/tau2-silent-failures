@@ -1,0 +1,6 @@
+data/raw/
+data/*.jsonl
+results/*/raw/
+.env
+.venv/
+__pycache__/
